@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌿 Croply AI
+# 🌿 AgriFlow AI
 
 ### AI-Powered Plant Health Platform
 
@@ -224,7 +224,8 @@ flowchart LR
 
 ```bash
 git clone https://github.com/rohithuppala-code/Croply_AI.git
-cd Croply_AI
+cd AgriFlow_AI
+
 ```
 
 ### 2. Backend Setup & Run
